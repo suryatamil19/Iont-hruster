@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NASA Facts — Ion Propulsion</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#00bcd4;
+      --muted:#9aa7b2;
+      --text:#e6f2f5;
+      --radius:12px;
+      --max-width:1000px;
+    }
+    body{
+      margin:0;
+      font-family: Inter, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#071021 0%, #061425 100%);
+      color:var(--text);
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+    header.card{
+      background:linear-gradient(90deg, rgba(0,188,212,0.08), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:24px;
+      margin-bottom:20px;
+      display:flex;
+      gap:20px;
+      align-items:center;
+      box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+    }
+    .brand{
+      min-width:88px;
+      height:88px;
+      border-radius:10px;
+      background:linear-gradient(180deg,#013243,#002432);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:18px;
+      letter-spacing:2px;
+      color:var(--accent);
+    }
+    header h1{ margin:0; font-size:20px; }
+    header p{ margin:6px 0 0 0; color:var(--muted); font-size:14px; }
+
+    main {
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      align-items:start;
+    }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+    }
+
+    article.card{
+      line-height:1.6;
+      font-size:15px;
+    }
+
+    aside.card{
+      position:sticky;
+      top:32px;
+      height:fit-content;
+    }
+
+    h2{ margin-top:0; color:var(--accent); font-size:18px; }
+    h3{ margin-bottom:6px; color:#cfeff4; font-size:15px;}
+    .muted{ color:var(--muted); font-size:13px; }
+
+    .figure{
+      margin:12px 0;
+      border-radius:10px;
+      overflow:hidden;
+      background:#071826;
+    }
+    .figure img{ width:100%; height:auto; display:block; }
+    .figcap{ padding:10px; font-size:13px; color:var(--muted); }
+
+    ul{
+      padding-left:18px;
+    }
+
+    footer{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+
+    .contact{
+      margin-top:12px;
+      background:rgba(255,255,255,0.02);
+      padding:10px;
+      border-radius:8px;
+      font-size:14px;
+    }
+
+    @media (max-width:940px){
+      main{ grid-template-columns: 1fr; }
+      aside.card{ position:relative; top:0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <div class="brand">NASA</div>
+      <div>
+        <h1>NASA Facts — Ion Propulsion</h1>
+        <p class="muted">An overview of ion thrusters: how they work, current use, history, and future developments.</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="card" id="content">
+        <h2>Ion Propulsion</h2>
+        <p class="muted">Ion thrusters are being designed for a wide variety of missions — from satellite station-keeping to deep space exploration.</p>
+
+        <h3>How Does an Ion Thruster Work?</h3>
+        <p>An ion thruster ionizes propellant such as xenon and accelerates ions using electric fields to generate thrust.</p>
+
+        <!-- 🔵 REAL IMAGE 1: Deep Space 1 ion engine -->
+        <div class="figure">
+          <img src="https://photojournal.jpl.nasa.gov/jpeg/PIA04238.jpg"
+               alt="Deep Space 1 ion engine during test">
+          <div class="figcap">Deep Space 1's ion engine under test. (NASA/JPL)</div>
+        </div>
+
+        <p>Electrons bombard xenon atoms, creating ions that are accelerated out of the thruster at extremely high speed.</p>
+
+        <!-- 🔵 REAL IMAGE 2: Dawn spacecraft interior -->
+        <div class="figure">
+          <img src="https://photojournal.jpl.nasa.gov/jpeg/PIA12023.jpg"
+               alt="Dawn spacecraft interior showing ion propulsion hardware">
+          <div class="figcap">Interior view of the Dawn spacecraft showing xenon feed system. (NASA/JPL)</div>
+        </div>
+
+        <h3>Primary Components</h3>
+        <ul>
+          <li>Ion thruster</li>
+          <li>Power Processing Unit (PPU)</li>
+          <li>Propellant Management System (PMS)</li>
+          <li>Digital Control & Interface Unit (DCIU)</li>
+        </ul>
+
+        <h3>Current Ion Propulsion</h3>
+        <p>NSTAR ion engines powered Deep Space 1 and the Dawn spacecraft.</p>
+
+        <!-- 🔵 REAL IMAGE 3: NEXT Ion Thruster -->
+        <div class="figure">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/NASA_NEXT_Ion_thruster.712983main_NEXT_LDT_Thrusterhi-res_full.jpg"
+               alt="NASA NEXT ion thruster">
+          <div class="figcap">NASA's NEXT (Evolutionary Xenon Thruster) engine. (NASA)</div>
+        </div>
+
+        <h3>Future Ion Propulsion</h3>
+        <p>NEXT and Annular Engine designs will enable higher power and longer-duration missions.</p>
+
+        <h3>Past Ion Propulsion</h3>
+        <p>NASA began ion propulsion development in the 1950s. Deep Space 1 was the first primarily ion-propelled spacecraft.</p>
+
+        <!-- 🔵 REAL IMAGE 4: Dawn near Vesta & Ceres -->
+        <div class="figure">
+          <img src="https://photojournal.jpl.nasa.gov/jpeg/PIA12033.jpg"
+               alt="Dawn spacecraft flying near Vesta and Ceres">
+          <div class="figcap">Artist's concept of the Dawn spacecraft orbiting Vesta and Ceres. (NASA/JPL)</div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:18px 0;">
+      </article>
+
+      <aside class="card">
+        <h3>Contents</h3>
+        <ol class="muted">
+          <li>How Ion Thrusters Work</li>
+          <li>Primary Components</li>
+          <li>Current Ion Propulsion</li>
+          <li>Future Ion Propulsion</li>
+          <li>Past Ion Propulsion</li>
+        </ol>
+      </aside>
+    </main>
+
+    <footer class="card">
+      <div>Source: NASA / JPL Public Domain</div>
+    </footer>
+  </div>
+</body>
+</html>

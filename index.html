@@ -1,0 +1,235 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NASA Facts — Ion Propulsion</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#00bcd4;
+      --muted:#9aa7b2;
+      --text:#e6f2f5;
+      --radius:12px;
+      --max-width:1000px;
+    }
+    body{
+      margin:0;
+      font-family: Inter, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#071021 0%, #061425 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+    header.card{
+      background:linear-gradient(90deg, rgba(0,188,212,0.08), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:24px;
+      margin-bottom:20px;
+      display:flex;
+      gap:20px;
+      align-items:center;
+      box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+    }
+    .brand{
+      min-width:88px;
+      height:88px;
+      border-radius:10px;
+      background:linear-gradient(180deg,#013243,#002432);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:18px;
+      letter-spacing:2px;
+      color:var(--accent);
+    }
+    header h1{ margin:0; font-size:20px; }
+    header p{ margin:6px 0 0 0; color:var(--muted); font-size:14px; }
+
+    main {
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      align-items:start;
+    }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+    }
+
+    article.card{
+      line-height:1.6;
+      font-size:15px;
+    }
+
+    aside.card{
+      position:sticky;
+      top:32px;
+      height:fit-content;
+    }
+
+    h2{ margin-top:0; color:var(--accent); font-size:18px; }
+    h3{ margin-bottom:6px; color:#cfeff4; font-size:15px;}
+    .muted{ color:var(--muted); font-size:13px; }
+
+    .figure{
+      margin:12px 0;
+      border-radius:10px;
+      overflow:hidden;
+      background:#071826;
+    }
+    .figure img{ width:100%; height:auto; display:block; }
+    .figcap{ padding:10px; font-size:13px; color:var(--muted); }
+
+    ul{
+      padding-left:18px;
+    }
+
+    footer{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+
+    .contact{
+      margin-top:12px;
+      background:rgba(255,255,255,0.02);
+      padding:10px;
+      border-radius:8px;
+      font-size:14px;
+    }
+
+    /* responsive */
+    @media (max-width:940px){
+      main{ grid-template-columns: 1fr; }
+      aside.card{ position:relative; top:0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <div class="brand">NASA</div>
+      <div>
+        <h1>NASA Facts — Ion Propulsion</h1>
+        <p class="muted">An overview of ion thrusters: how they work, current use, history, and future developments.</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- Main content -->
+      <article class="card" id="content">
+        <h2>Ion Propulsion</h2>
+        <p class="muted">Ion thrusters are being designed for a wide variety of missions — from keeping communications satellites in the proper position (station-keeping) to propelling spacecraft throughout our solar system. These thrusters have high specific impulses (ratio of thrust to the rate of propellant consumption), so they require significantly less propellant for a given mission than would be needed with chemical propulsion. Ion propulsion can enable missions that would otherwise be impossible with chemical propellant alone.</p>
+
+        <h3>How Does an Ion Thruster Work?</h3>
+        <p>An ion thruster ionizes propellant by adding or removing electrons to produce ions. Most thrusters ionize propellant by electron bombardment: a high-energy electron collides with a propellant atom, releasing electrons from the atom and resulting in a positively charged ion. The result is a plasma — a mix of positive ions and electrons with no net electric charge. Plasma behaves like a gas but is strongly affected by electric and magnetic fields.</p>
+
+        <p>The most common propellant for ion propulsion is <strong>xenon</strong>. Xenon is easily ionized, has a high atomic mass (which generates useful thrust when accelerated), is inert, and stores densely — all desirable properties for spacecraft propellant. Electrons for ionization are often produced by a hollow cathode via thermionic emission.</p>
+
+        <div class="figure" aria-hidden="false">
+          <!-- Replace src with a real image path if available -->
+          <img src="placeholder-plasma.jpg" alt="Illustration: Plasma produced by an ion thruster (replace with actual image)">
+          <div class="figcap">Plasma produced by an ion thruster. (image placeholder)</div>
+        </div>
+
+        <p>Electrons generated by the discharge cathode are attracted to the discharge chamber walls, which are held at a high positive potential by the thruster's power supply. Neutral propellant is injected into the discharge chamber where electrons bombard the propellant, producing positively charged ions and releasing more electrons. Strong magnets keep electrons from freely reaching the chamber walls, increasing the time they remain in the chamber and improving ionization probability.</p>
+
+        <p>Positively charged ions migrate toward grids with thousands of precisely aligned apertures at the aft end of the thruster. The first grid — the screen grid — is held at a high positive voltage, while an accelerator grid is held at a negative potential. Ions passing between these grids are accelerated to very high speeds (up to ~90,000 mph) and expelled as an ion beam. A neutralizer (another hollow cathode) emits electrons into the beam so the exhaust remains neutral; without it, the spacecraft would accumulate charge that could pull ions back and reduce thrust.</p>
+
+        <h3>Primary Components</h3>
+        <ul>
+          <li><strong>Ion thruster:</strong> the device that ionizes and accelerates the propellant.</li>
+          <li><strong>Power Processing Unit (PPU):</strong> converts spacecraft electrical power (solar or nuclear) to the voltages and currents needed to run cathodes, bias the grids, and produce the ion beam.</li>
+          <li><strong>Propellant Management System (PMS):</strong> typically has a high-pressure assembly (HPA) to reduce storage pressure and a low-pressure assembly (LPA) to meter propellant to the thruster precisely.</li>
+          <li><strong>Digital Control & Interface Unit (DCIU):</strong> monitors and controls system performance and communicates with the spacecraft computer.</li>
+        </ul>
+
+        <h3>Current Ion Propulsion</h3>
+        <p>Ion thrusters based on NASA designs are now used for station-keeping on over 100 geosynchronous satellites. The NSTAR ion propulsion system (Glenn-developed technology) powered the Dawn spacecraft (launched 2007), enabling it to travel deep into the solar system. Dawn became the first spacecraft to orbit two separate objects in the asteroid belt: Vesta and Ceres.</p>
+
+        <div class="figure">
+          <img src="placeholder-dawn-vesta-ceres.jpg" alt="Left: Vesta as viewed by Dawn. Right: bright spots on Ceres. Replace with actual image">
+          <div class="figcap">Left: Vesta as viewed by Dawn. Right: bright spots on Ceres (image placeholders).</div>
+        </div>
+
+        <h3>Future Ion Propulsion</h3>
+        <p>NASA is developing higher-performance electric propulsion systems to broaden applications and reduce mission cost/trip time.</p>
+
+        <h4>NEXT (NASA Evolutionary Xenon Thruster)</h4>
+        <p>NEXT is a high-power ion propulsion system that operates at roughly three times the power level of NSTAR. NEXT was tested in long-duration ground tests (51,000 continuous hours — nearly 6 years) to demonstrate reliability. NASA awarded Aerojet Rocketdyne a contract to fabricate NEXT flight systems for future missions. Plans include scaling NEXT to higher power and thrust-to-power to serve NASA, commercial, and defense applications.</p>
+
+        <h4>Annular Engine</h4>
+        <p>NASA Glenn’s patented Annular Engine uses a new thruster design that creates an annular beam area about twice that of NEXT. This design could achieve much higher power and thrust levels, enabling ion thrusters to be used in new ways by reducing system cost and complexity while improving performance.</p>
+
+        <div class="figure">
+          <img src="placeholder-next-annular.jpg" alt="NEXT long-duration test and prototype thruster (replace with actual images)">
+          <div class="figcap">LEFT: NEXT long-duration test setup. RIGHT: Aerojet prototype NEXT thruster. (image placeholders)</div>
+        </div>
+
+        <h3>Past Ion Propulsion</h3>
+        <p>NASA Glenn Research Center has led ion propulsion since the late 1950s. Its first test in space was the Space Electric Rocket Test 1, flying on July 20, 1964. From 1998 to 2001, the NSTAR system enabled Deep Space 1 — the first primarily ion-propelled spacecraft — to travel over 163 million miles and perform flybys (including Comet Borrelly).</p>
+
+        <div class="figure">
+          <img src="placeholder-deepspace1.jpg" alt="Deep Space 1 composite images of Comet Borrelly (replace with actual image)">
+          <div class="figcap">Deep Space 1 composite images of Comet Borrelly (image placeholder).</div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:18px 0;">
+
+        <p class="muted"><strong>Quick summary:</strong> Ion propulsion provides low-thrust but extremely fuel-efficient propulsion by accelerating ionized xenon atoms through electric fields. It extends satellite life, enables deep-space missions (like Dawn and Deep Space 1), and is being advanced through technologies such as NEXT and the Annular Engine.</p>
+
+        <div class="contact">
+          <strong>More information / contact</strong>
+          <p class="muted" style="margin:6px 0 0 0;">NASA Glenn Research Center — Ion Propulsion information and contacts.</p>
+          <p style="margin:6px 0 0 0;font-size:13px;"><a href="mailto:michael.j.patterson@nasa.gov" style="color:var(--accent); text-decoration:none;">michael.j.patterson@nasa.gov</a></p>
+        </div>
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="card">
+        <h3>Contents</h3>
+        <nav class="muted">
+          <ol>
+            <li>How Does an Ion Thruster Work?</li>
+            <li>Primary Components</li>
+            <li>Current Ion Propulsion</li>
+            <li>Future Ion Propulsion</li>
+            <li>Past Ion Propulsion</li>
+          </ol>
+        </nav>
+
+        <h3 style="margin-top:14px;">Key Facts</h3>
+        <ul class="muted">
+          <li>Common propellant: <strong>Xenon</strong></li>
+          <li>Ion exhaust speeds: up to ~90,000 mph</li>
+          <li>NSTAR & NEXT are major NASA systems</li>
+          <li>Long-duration NEXT test: 51,000 hours</li>
+        </ul>
+
+        <h3 style="margin-top:14px;">Related missions</h3>
+        <p class="muted">Deep Space 1, Dawn (Vesta & Ceres), many geosynchronous satellites (station-keeping).</p>
+      </aside>
+    </main>
+
+    <footer class="card" role="contentinfo">
+      <div>Source: Converted from the NASA fact sheet <em>ionpropfact_sheet_ps-01628.pdf</em>. 0</div>
+      <div style="margin-top:8px;" class="muted">PS–01628–1215 · Visit <a href="http://www.nasa.gov" style="color:var(--accent); text-decoration:none;">nasa.gov</a> for official resources.</div>
+    </footer>
+  </div>
+</body>
+</html>
